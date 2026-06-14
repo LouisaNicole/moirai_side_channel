@@ -1,0 +1,28 @@
+##############################################################
+##
+## This file contains all the experiments required
+## to reproduce performance results of Moirai (ISCA'26).
+##
+## Please follow the README to know how to use this file.
+##
+###############################################################
+
+# configurations
+BASE = --warmup_instructions=50000000 --simulation_instructions=200000000 --llc_replacement_type=lru --config=$(MOIRAI_HOME)/config/nopref.ini --num_rob_partitions=1 --rob_partition_size=352 --rob_frontal_partition_ids=0 --rob_dorsal_partition_ids=0
+PYTHIA = --l2c_prefetcher_types=scooby --config=$(MOIRAI_HOME)/config/pythia.ini --scooby_enable_direct_pref_issue=true --scooby_pref_at_lower_level=true --scooby_dyn_degrees_type2=1,1,2,4
+PPF = --l2c_prefetcher_types=spp_ppf_dev --config=$(MOIRAI_HOME)/config/spp_ppf_dev.ini
+Berti = --warmup_instructions=50000000 --simulation_instructions=200000000 --llc_replacement_type=lru --l1d_prefetcher_types=vberti --config=$(MOIRAI_HOME)/config/berti.ini --num_rob_partitions=1 --rob_partition_size=352 --rob_frontal_partition_ids=0 --rob_dorsal_partition_ids=0
+IPCP = --warmup_instructions=50000000 --simulation_instructions=200000000 --llc_replacement_type=lru --l1d_prefetcher_types=ipcp --num_rob_partitions=1 --rob_partition_size=352 --rob_frontal_partition_ids=0 --rob_dorsal_partition_ids=0
+STRIDE = --warmup_instructions=50000000 --simulation_instructions=200000000 --llc_replacement_type=lru --l1d_prefetcher_types=stride --config=$(MOIRAI_HOME)/config/stride.ini --num_rob_partitions=1 --rob_partition_size=352 --rob_frontal_partition_ids=0 --rob_dorsal_partition_ids=0
+Moirai = --warmup_instructions=50000000 --simulation_instructions=200000000 --llc_replacement_type=lru --l1d_prefetcher_types=moirai --config=$(MOIRAI_HOME)/config/moirai.ini --num_rob_partitions=1 --rob_partition_size=352 --rob_frontal_partition_ids=0 --rob_dorsal_partition_ids=0
+
+OCP_PERC = --config=$(MOIRAI_HOME)/config/ocp_hermes.ini
+HERMES_O = --config=$(MOIRAI_HOME)/config/hermes_base.ini --ddrp_req_latency=6
+
+#nopref              $(BASE)
+#ppf                 $(BASE) $(PPF)
+#berti               $(Berti)
+#ipcp                      $(IPCP)
+#pythia_with_hermes_o    $(BASE) $(PYTHIA) $(OCP_PERC) $(HERMES_O)
+
+moirai        $(Moirai)
