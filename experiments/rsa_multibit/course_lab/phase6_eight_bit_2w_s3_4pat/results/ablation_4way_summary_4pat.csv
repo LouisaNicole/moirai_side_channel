@@ -1,0 +1,5 @@
+configuration,capnet_on,aux_on,completed_runs,calib0_grid_hits,s2_locked,valid_coverage,valid_accuracy,conservative_accuracy,raw_classified_accuracy,unstable_positions,exact_8bit_groups,total_cycles_range,avg_cycles_per_bit
+native,1,1,8/8,130/1555 (8.36%),40/64 (62.5%),40/64 (62.5%),40/40 (100.0%),40/64 (62.5%),40/40 (100.0%),0,2/8 (25.0%),1225018 ~ 2542214,246162
+aux_off,1,0,8/8,242/1410 (17.16%),46/64 (71.9%),46/64 (71.9%),46/46 (100.0%),46/64 (71.9%),46/46 (100.0%),0,1/8 (12.5%),1027759 ~ 2819232,278791
+capnet_off,0,1,8/8,0/2560 (0.00%),0/64 (0.0%),0/64 (0.0%),NOT_DEFINED,0/64 (0.0%),NOT_DEFINED,0,0/8 (0.0%),3028662 ~ 3350130,398569
+both_off,0,0,8/8,0/2560 (0.00%),0/64 (0.0%),0/64 (0.0%),NOT_DEFINED,0/64 (0.0%),NOT_DEFINED,0,0/8 (0.0%),3733049 ~ 4049463,486531

@@ -1,0 +1,49 @@
+{
+  "flush_kernel_identical": true,
+  "protocol_h_identical": true,
+  "online_latency_only": true,
+  "simulator_binary": "/mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/experiments/rsa_multibit/course_lab/phase6_eight_bit_2w_s3_3sig/isolated_simulator/bin/champsim",
+  "simulator_sha256": "4cc5e6fa359eee8e9efb76cb8d60623f7d22fd5c7e1d61da33e01331797ed035",
+  "four_pattern_library": {
+    "P0_FWD": [
+      -1,
+      2,
+      1,
+      2
+    ],
+    "P1_REV": [
+      1,
+      -2,
+      -1,
+      -2
+    ],
+    "P2_ALT_FWD": [
+      3,
+      -1,
+      3,
+      -1
+    ],
+    "P3_ALT_REV": [
+      -3,
+      1,
+      -3,
+      1
+    ],
+    "grid_fwd": [
+      27,
+      30,
+      33,
+      36,
+      39
+    ],
+    "grid_rev": [
+      24,
+      27,
+      30,
+      33,
+      36
+    ],
+    "flush_pages": 128,
+    "max_windows": 2
+  }
+}

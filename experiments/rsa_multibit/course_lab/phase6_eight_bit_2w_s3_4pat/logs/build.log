@@ -1,0 +1,26 @@
+workload.c: In function ‘p23_checkpoint’:
+workload.c:18:62: warning: unused parameter ‘k’ [-Wunused-parameter]
+   18 | __attribute__((naked,noinline)) void p23_checkpoint(uint64_t k,uint64_t p,uint64_t e,uint64_t t,P23State *s){__asm__ volatile("nop; ret");}
+      |                                                     ~~~~~~~~~^
+workload.c:18:73: warning: unused parameter ‘p’ [-Wunused-parameter]
+   18 | __attribute__((naked,noinline)) void p23_checkpoint(uint64_t k,uint64_t p,uint64_t e,uint64_t t,P23State *s){__asm__ volatile("nop; ret");}
+      |                                                                ~~~~~~~~~^
+workload.c:18:84: warning: unused parameter ‘e’ [-Wunused-parameter]
+   18 | __attribute__((naked,noinline)) void p23_checkpoint(uint64_t k,uint64_t p,uint64_t e,uint64_t t,P23State *s){__asm__ volatile("nop; ret");}
+      |                                                                           ~~~~~~~~~^
+workload.c:18:95: warning: unused parameter ‘t’ [-Wunused-parameter]
+   18 | __attribute__((naked,noinline)) void p23_checkpoint(uint64_t k,uint64_t p,uint64_t e,uint64_t t,P23State *s){__asm__ volatile("nop; ret");}
+      |                                                                                      ~~~~~~~~~^
+workload.c:18:107: warning: unused parameter ‘s’ [-Wunused-parameter]
+   18 | __attribute__((naked,noinline)) void p23_checkpoint(uint64_t k,uint64_t p,uint64_t e,uint64_t t,P23State *s){__asm__ volatile("nop; ret");}
+      |                                                                                                 ~~~~~~~~~~^
+workload.c: At top level:
+workload.c:43:46: warning: ‘controlled_path’ defined but not used [-Wunused-function]
+   43 | static __attribute__((noinline,noclone)) int controlled_path(const volatile uint64_t *page,unsigned condition,unsigned continue_s5,unsigned tag){
+      |                                              ^~~~~~~~~~~~~~~
+workload.c:28:39: warning: ‘offpage’ defined but not used [-Wunused-function]
+   28 | static __attribute__((noinline)) void offpage(const volatile uint64_t *p){
+      |                                       ^~~~~~~
+workload.c:27:38: warning: ‘history’ defined but not used [-Wunused-function]
+   27 | static __attribute__((noinline)) int history(const volatile uint64_t *p){sink=demand(p+2*8,0);return periodic(p,2,0,16);}
+      |                                      ^~~~~~~

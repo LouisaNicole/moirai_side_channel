@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "file_count": 45412,
+  "symlink_count": 1,
+  "symlinks_unchanged": true,
+  "total_bytes": 4375274640,
+  "changed_or_removed": [],
+  "added": [],
+  "root_availability_equal": true
+}

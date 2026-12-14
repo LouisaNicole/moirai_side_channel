@@ -1,0 +1,175 @@
+{
+  "ab_overall": [
+    {
+      "variant": "Baseline_2W(15-blk)",
+      "configuration": "native",
+      "completed_runs": "8/8",
+      "valid_coverage": "20/64 (31.2%)",
+      "valid_accuracy": "19/20 (95.0%)",
+      "conservative_accuracy": "19/64 (29.7%)",
+      "raw_classified_accuracy": "20/21 (95.2%)",
+      "unstable_positions": 1,
+      "exact_8bit_groups": "0/8 (0.0%)",
+      "total_cycles_range": "2777101 ~ 3300154",
+      "avg_cycles_per_bit": "377595"
+    },
+    {
+      "variant": "2W_S3(2-Pat)",
+      "configuration": "native",
+      "completed_runs": "8/8",
+      "valid_coverage": "34/64 (53.1%)",
+      "valid_accuracy": "34/34 (100.0%)",
+      "conservative_accuracy": "34/64 (53.1%)",
+      "raw_classified_accuracy": "38/38 (100.0%)",
+      "unstable_positions": 4,
+      "exact_8bit_groups": "0/8 (0.0%)",
+      "total_cycles_range": "1542722 ~ 2363678",
+      "avg_cycles_per_bit": "238582"
+    },
+    {
+      "variant": "2W_S3_4Pat(4-Pat)",
+      "configuration": "native",
+      "completed_runs": "8/8",
+      "valid_coverage": "40/64 (62.5%)",
+      "valid_accuracy": "40/40 (100.0%)",
+      "conservative_accuracy": "40/64 (62.5%)",
+      "raw_classified_accuracy": "40/40 (100.0%)",
+      "unstable_positions": 0,
+      "exact_8bit_groups": "2/8 (25.0%)",
+      "total_cycles_range": "1225018 ~ 2542214",
+      "avg_cycles_per_bit": "246162"
+    },
+    {
+      "variant": "Baseline_2W(15-blk)",
+      "configuration": "aux_off",
+      "completed_runs": "8/8",
+      "valid_coverage": "37/64 (57.8%)",
+      "valid_accuracy": "36/37 (97.3%)",
+      "conservative_accuracy": "36/64 (56.2%)",
+      "raw_classified_accuracy": "36/37 (97.3%)",
+      "unstable_positions": 0,
+      "exact_8bit_groups": "0/8 (0.0%)",
+      "total_cycles_range": "2763921 ~ 3543995",
+      "avg_cycles_per_bit": "392569"
+    },
+    {
+      "variant": "2W_S3(2-Pat)",
+      "configuration": "aux_off",
+      "completed_runs": "8/8",
+      "valid_coverage": "37/64 (57.8%)",
+      "valid_accuracy": "37/37 (100.0%)",
+      "conservative_accuracy": "37/64 (57.8%)",
+      "raw_classified_accuracy": "37/37 (100.0%)",
+      "unstable_positions": 0,
+      "exact_8bit_groups": "1/8 (12.5%)",
+      "total_cycles_range": "1861430 ~ 2732969",
+      "avg_cycles_per_bit": "270984"
+    },
+    {
+      "variant": "2W_S3_4Pat(4-Pat)",
+      "configuration": "aux_off",
+      "completed_runs": "8/8",
+      "valid_coverage": "46/64 (71.9%)",
+      "valid_accuracy": "46/46 (100.0%)",
+      "conservative_accuracy": "46/64 (71.9%)",
+      "raw_classified_accuracy": "46/46 (100.0%)",
+      "unstable_positions": 0,
+      "exact_8bit_groups": "1/8 (12.5%)",
+      "total_cycles_range": "1027759 ~ 2819232",
+      "avg_cycles_per_bit": "278791"
+    }
+  ],
+  "pat_breakdown": [
+    {
+      "configuration": "native",
+      "pattern": "P0_FWD",
+      "attempts": 104,
+      "all5_miss": "69/104 (66.3%)",
+      "total_locked": 28,
+      "valid_locked": 28,
+      "valid_accuracy": "28/28 (100.0%)",
+      "unstable": 0
+    },
+    {
+      "configuration": "native",
+      "pattern": "P1_REV",
+      "attempts": 76,
+      "all5_miss": "63/76 (82.9%)",
+      "total_locked": 9,
+      "valid_locked": 9,
+      "valid_accuracy": "9/9 (100.0%)",
+      "unstable": 0
+    },
+    {
+      "configuration": "native",
+      "pattern": "P2_ALT_FWD",
+      "attempts": 67,
+      "all5_miss": "64/67 (95.5%)",
+      "total_locked": 3,
+      "valid_locked": 3,
+      "valid_accuracy": "3/3 (100.0%)",
+      "unstable": 0
+    },
+    {
+      "configuration": "native",
+      "pattern": "P3_ALT_REV",
+      "attempts": 64,
+      "all5_miss": "64/64 (100.0%)",
+      "total_locked": 0,
+      "valid_locked": 0,
+      "valid_accuracy": "NOT_DEFINED",
+      "unstable": 0
+    },
+    {
+      "configuration": "aux_off",
+      "pattern": "P0_FWD",
+      "attempts": 99,
+      "all5_miss": "45/99 (45.5%)",
+      "total_locked": 30,
+      "valid_locked": 30,
+      "valid_accuracy": "30/30 (100.0%)",
+      "unstable": 0
+    },
+    {
+      "configuration": "aux_off",
+      "pattern": "P1_REV",
+      "attempts": 69,
+      "all5_miss": "55/69 (79.7%)",
+      "total_locked": 8,
+      "valid_locked": 8,
+      "valid_accuracy": "8/8 (100.0%)",
+      "unstable": 0
+    },
+    {
+      "configuration": "aux_off",
+      "pattern": "P2_ALT_FWD",
+      "attempts": 61,
+      "all5_miss": "46/61 (75.4%)",
+      "total_locked": 8,
+      "valid_locked": 8,
+      "valid_accuracy": "8/8 (100.0%)",
+      "unstable": 0
+    },
+    {
+      "configuration": "aux_off",
+      "pattern": "P3_ALT_REV",
+      "attempts": 53,
+      "all5_miss": "51/53 (96.2%)",
+      "total_locked": 0,
+      "valid_locked": 0,
+      "valid_accuracy": "NOT_DEFINED",
+      "unstable": 0
+    }
+  ],
+  "oracle_all_pass": true,
+  "protection": {
+    "status": "PASS",
+    "file_count": 45412,
+    "symlink_count": 1,
+    "symlinks_unchanged": true,
+    "total_bytes": 4375274640,
+    "root_availability_equal": true,
+    "changed_or_removed_count": 0,
+    "added_count": 0
+  }
+}
