@@ -1,0 +1,19 @@
+HASH_PROGRESS phase6_eight_bit_2w_s3 20000 / 20068
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/experiments/rsa_multibit/course_lab/phase6_eight_bit_2w_s3 20068
+HASH_PROGRESS phase6_eight_bit_2w_s3_4pat 20000 / 28244
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/experiments/rsa_multibit/course_lab/phase6_eight_bit_2w_s3_4pat 28244
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/experiments/rsa_multibit/course_lab/phase6_eight_bit 443
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/experiments/rsa_multibit/course_lab/phase6_two_bit 10606
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/experiments/rsa_multibit/course_lab/phase6_one_bit 7406
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/experiments/rsa_multibit/course_lab/phase6_ablation 4665
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/inc 79
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/src 27
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/prefetcher 39
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/branch 12
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/replacement 13
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/libbf 360
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/config 27
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/tracer 7
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/cvp_tracer 2
+HASHED /mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/bin 2
+PROTECTION_BEFORE_COMPLETE 72000 6349632958

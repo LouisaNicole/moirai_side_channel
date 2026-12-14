@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/experiments/rsa_multibit/course_lab/phase6_eight_bit_2w_s3_4pat_3sig/analyze_all.py", line 108, in <module>
+    s7_lat = next((x for x in lat if x['position'] == gpos_s and x['kind'] == '12'), None)
+  File "/mnt/e/luyimin/research/llm/moirai/Moirai_ISCA2026/experiments/rsa_multibit/course_lab/phase6_eight_bit_2w_s3_4pat_3sig/analyze_all.py", line 108, in <genexpr>
+    s7_lat = next((x for x in lat if x['position'] == gpos_s and x['kind'] == '12'), None)
+KeyError: 'kind'
