@@ -1,1 +1,2 @@
-experiments/rsa_multibit/course_lab/phase6_eight_bit_2w_s3_4pat/raw
+/experiments/rsa_multibit/exp*/raw/
+/experiments/rsa_multibit/exp*/phase*/cross*/raw/

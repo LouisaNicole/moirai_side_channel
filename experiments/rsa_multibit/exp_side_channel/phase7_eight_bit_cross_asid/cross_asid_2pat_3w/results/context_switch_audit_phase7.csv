@@ -1,0 +1,17 @@
+group,configuration,switches,weight_preserved,ht_preserved,total_tlb_flushed
+G0,ctx_shared_native,33,33/33,33/33,2350
+G0,ctx_shared_aux_off,33,33/33,33/33,2331
+G1,ctx_shared_native,33,33/33,33/33,3173
+G1,ctx_shared_aux_off,33,33/33,33/33,4344
+G2,ctx_shared_native,33,33/33,33/33,1530
+G2,ctx_shared_aux_off,33,33/33,33/33,662
+G3,ctx_shared_native,33,33/33,33/33,4304
+G3,ctx_shared_aux_off,33,33/33,33/33,3780
+G4,ctx_shared_native,33,33/33,33/33,2928
+G4,ctx_shared_aux_off,33,33/33,33/33,3468
+G5,ctx_shared_native,33,33/33,33/33,4840
+G5,ctx_shared_aux_off,33,33/33,33/33,4035
+G6,ctx_shared_native,33,33/33,33/33,4845
+G6,ctx_shared_aux_off,33,33/33,33/33,4537
+G7,ctx_shared_native,33,33/33,33/33,4316
+G7,ctx_shared_aux_off,33,33/33,33/33,4851

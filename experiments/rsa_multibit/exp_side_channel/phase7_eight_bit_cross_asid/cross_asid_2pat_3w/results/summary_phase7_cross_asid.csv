@@ -1,0 +1,3 @@
+configuration,completed_runs,valid_coverage,valid_accuracy,conservative_accuracy,raw_classified_accuracy,pred_0_vs_1,exact_8bit_groups,avg_cycles_per_bit
+ctx_shared_native,8/8,39/64 (60.9%),39/39 (100.0%),39/64 (60.9%),40/40 (100.0%),21 / 18,1/8 (12.5%),445341
+ctx_shared_aux_off,8/8,34/64 (53.1%),34/34 (100.0%),34/64 (53.1%),40/40 (100.0%),20 / 14,0/8 (0.0%),487601

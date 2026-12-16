@@ -1,0 +1,59 @@
+#include <cassert>
+
+#include "commons.h"
+#include "ooo_cpu.h"
+#include "tagescl/tagescl.hpp"
+
+using tagescl_predictor_type = tagescl::Tage_SC_L<tagescl::CONFIG_64KB>;
+
+tagescl_predictor_type* tagescl_predictor[NUM_CPUS];
+uint32_t tagescl_branch_id[NUM_CPUS];
+uint64_t tagescl_last_ip[NUM_CPUS];
+uint8_t tagescl_has_prediction[NUM_CPUS];
+
+static tagescl::Branch_Type make_tagescl_branch_type(uint8_t branch_type)
+{
+    tagescl::Branch_Type type{};
+    type.is_conditional = (branch_type == NOT_BRANCH) || (branch_type == BRANCH_CONDITIONAL) || (branch_type == BRANCH_OTHER);
+    type.is_indirect = (branch_type == BRANCH_INDIRECT) || (branch_type == BRANCH_INDIRECT_CALL) || (branch_type == BRANCH_RETURN)
+                       || (branch_type == BRANCH_OTHER);
+    return type;
+}
+
+void O3_CPU::initialize_branch_predictor()
+{
+    cout << "CPU " << cpu << " TAGE-SC-L branch predictor" << endl;
+    tagescl_predictor[cpu] = new tagescl_predictor_type(1);
+    tagescl_has_prediction[cpu] = 0;
+}
+
+uint8_t O3_CPU::predict_branch(uint64_t ip)
+{
+    if (tagescl_has_prediction[cpu]) {
+        tagescl_predictor[cpu]->retire_non_branch_ip(tagescl_branch_id[cpu]);
+        tagescl_has_prediction[cpu] = 0;
+    }
+
+    tagescl_branch_id[cpu] = tagescl_predictor[cpu]->get_new_branch_id();
+    tagescl_last_ip[cpu] = ip;
+    tagescl_has_prediction[cpu] = 1;
+
+    return tagescl_predictor[cpu]->get_prediction(tagescl_branch_id[cpu], ip);
+}
+
+void O3_CPU::last_branch_result(uint64_t ip, uint8_t taken, uint8_t branch_type, uint64_t branch_target)
+{
+    assert(tagescl_has_prediction[cpu]);
+    assert(tagescl_last_ip[cpu] == ip);
+
+    auto type = make_tagescl_branch_type(branch_type);
+
+    tagescl_predictor[cpu]->update_speculative_state(tagescl_branch_id[cpu], ip, type, taken, branch_target);
+
+    if (type.is_conditional) {
+        tagescl_predictor[cpu]->commit_state(tagescl_branch_id[cpu], ip, type, taken);
+    }
+
+    tagescl_predictor[cpu]->commit_state_at_retire(tagescl_branch_id[cpu], ip, type, taken, branch_target);
+    tagescl_has_prediction[cpu] = 0;
+}

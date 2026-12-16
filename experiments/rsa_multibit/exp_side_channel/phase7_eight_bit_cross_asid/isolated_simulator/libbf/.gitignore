@@ -1,0 +1,14 @@
+.*swp
+.*swo
+.DS_Store
+build
+doc/gh-pages
+Makefile
+.idea
+cmake-build-*/
+
+grep -qxF '/build/' "$P/.gitignore" || \
+    echo '/build/' >> "$P/.gitignore"
+
+grep -qxF '/libbf' "$P/.gitignore" || \
+    echo '/libbf' >> "$P/.gitignore"
